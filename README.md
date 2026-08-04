@@ -105,5 +105,5 @@ Avant de lancer le projet, assurez-vous d’avoir :
 
 ## 👨‍💻 Auteur
 
-Développé par **Hamza JOUAL & Zakaria DIOURI**  
+Développé par **Hamza JOUAL**  
 🎓 Projet académique Android
